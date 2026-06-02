@@ -1,0 +1,6 @@
+{
+  "name": "Dungeon Logic Puzzles",
+  "description": "Solve procedurally generated 2D room-based logic puzzles and traps to escape the dungeon.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
